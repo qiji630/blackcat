@@ -17,9 +17,8 @@
 
 ## 下载和使用
 
-1. 下载BlackCat64-handoff-6.14.3.zip。（该项目为全代码工程版，写这个仓库的笨蛋不会拆包放release）
-2. 打开BlackCat64-handoff-6.14.3.zip\BlackCat64-handoff-6.14.3\blackcat64\dist，双击BlackCat64-v6.14.3.exe，
-在弹出的窗口里选择要打开的 NPK。（该exe可脱离整个工程单独拖出去运行）
+1. release下载黑猫6.14.3.exe。
+2. 双击BlackCat64-v6.14.3.exe，在弹出的窗口里选择要打开的 NPK。（该exe可脱离整个工程单独拖出去运行）
 3. 如果只想进编辑器，取消选择即可；也可以用下面的 `-editor` 参数跳过选择框。
 
 可以直接把 NPK 文件拖到 exe 图标上。
